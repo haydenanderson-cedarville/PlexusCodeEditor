@@ -1,0 +1,80 @@
+[
+  {
+    "path": "General/01-Home.png",
+    "title": "Home",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/02-New-Project.png",
+    "title": "New project",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/03-Projects.png",
+    "title": "Projects",
+    "description": "Open saved projects.",
+    "views": []
+  },
+  {
+    "path": "General/04-Project-Editor.png",
+    "title": "Project editor",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/05-Block-Inspector.png",
+    "title": "Block inspector",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/06-Program-Output.png",
+    "title": "Program output",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/07-Full-Screen-Output.png",
+    "title": "Full-screen output",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/08-Game-State.png",
+    "title": "Game state",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/09-Project-Settings.png",
+    "title": "Project settings",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/10-Editor-Guide.png",
+    "title": "Editor guide",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/11-Settings.png",
+    "title": "Settings",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "General/12-About.png",
+    "title": "About",
+    "description": "Representative app screen or sheet.",
+    "views": []
+  },
+  {
+    "path": "Plexus_Icon_Transparent.png",
+    "title": "Plexus icon \u2014 transparent PNG",
+    "description": "Icon only, without the wordmark.",
+    "views": []
+  }
+]

@@ -1,0 +1,4 @@
+Plexus_Icon_Transparent.png
+Transparent icon extracted from the existing logo using the built-in image generation tool.
+Prompt: Extract only the standalone interlocking purple P symbol on the left, including its rounded square terminal nodes; remove the plexus wordmark and background; preserve silhouette, proportions and original gradients.
+The application asset was not replaced.
